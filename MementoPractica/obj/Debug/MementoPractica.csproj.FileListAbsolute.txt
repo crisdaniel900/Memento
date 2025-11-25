@@ -1,0 +1,7 @@
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\bin\Debug\MementoPractica.exe.config
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\bin\Debug\MementoPractica.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\bin\Debug\MementoPractica.pdb
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\obj\Debug\MementoPractica.csproj.AssemblyReference.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\obj\Debug\MementoPractica.csproj.CoreCompileInputs.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\obj\Debug\MementoPractica.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\MementoPractica\MementoPractica\obj\Debug\MementoPractica.pdb
